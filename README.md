@@ -6,7 +6,7 @@ This project analyses the supplied electric vehicle dataset to support market st
 
 ## Live project
 
-- [Live EV Analytics Website](https://public.tableau.com/app/profile/soumya.tiwari2929/viz/EVMarketPerformanceInsights_17980346110390/EVMarketAnalysis-soumya)
+- [Live EV Analytics Website](http://127.0.0.1:5000/)
 - [Tableau Public Dashboard](https://public.tableau.com/app/profile/soumya.tiwari2929/viz/EVMarketPerformanceInsights_17980346110390/EVMarketAnalysis-soumya)
 - [Tableau Public Story](https://public.tableau.com/app/profile/soumya.tiwari2929/viz/EVMarketPerformanceInsights_17980346110390/EVMarketAnalysis-soumya)
 - [Demonstration video (Google Drive)](https://drive.google.com/file/d/1m7cgTSeGcCIXNEwb5WxyLYjKt43aIGl7/view?usp=sharing)
