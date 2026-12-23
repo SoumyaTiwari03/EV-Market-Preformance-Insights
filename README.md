@@ -42,7 +42,7 @@ The project documentation covers eight phases: ideation, requirement analysis, p
 
 ## Public web integration (GitHub Pages)
 
-The [public website](https://raghavupadhyaya.github.io/EV-Market-Performance-Analysis/) hosts a static HTML version of the dashboard and Story interface, using the same published Tableau views and author watermark. It requires no local Python installation; Tableau Public supplies the interactive visualisations. The original Flask application is retained for local demonstration.
+The [public website](https://public.tableau.com/app/profile/soumya.tiwari2929/viz/EVMarketPerformanceInsights_17980346110390/EVMarketAnalysis-soumya) hosts a static HTML version of the dashboard and Story interface, using the same published Tableau views and author watermark. It requires no local Python installation; Tableau Public supplies the interactive visualisations. The original Flask application is retained for local demonstration.
 
 ## Flask web integration
 
