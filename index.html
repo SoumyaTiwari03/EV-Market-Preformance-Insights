@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EV Market Performance &amp; Insights | EV Analytics</title>
+  <title>{{ view.title }} | EV Analytics</title>
   <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
   <style>
     * { box-sizing: border-box; }
@@ -32,17 +32,17 @@
     <h1>Electric Vehicle Market Performance &amp; Insights (2018–2026)</h1>
     <p>Data Analytics with Tableau · Solo capstone project</p>
     <nav aria-label="Visualisation navigation">
-      <a href="index.html" aria-current="page">Dashboard</a>
-      <a href="story.html">Story</a>
+      <a href="{{ url_for('dashboard') }}"{% if active == 'dashboard' %} aria-current="page"{% endif %}>Dashboard</a>
+      <a href="{{ url_for('story') }}"{% if active == 'story' %} aria-current="page"{% endif %}>Story</a>
     </nav>
   </header>
   <main>
     <div class="intro">
-      <div><h2>EV Market Performance &amp; Insights</h2><p>Nine interactive visualisations covering market strategy, manufacturers and battery technology.</p></div>
-      <a class="link" href="https://public.tableau.com/app/profile/soumya.tiwari2929/viz/EVMarketPerformanceInsights_17980346110390/EVMarketAnalysis-soumya" target="_blank" rel="noopener noreferrer">Open in Tableau Public</a>
+      <div><h2>{{ view.title }}</h2><p>{{ view.description }}</p></div>
+      <a class="link" href="{{ public_url }}" target="_blank" rel="noopener noreferrer">Open in Tableau Public</a>
     </div>
     <div class="viz">
-      <tableau-viz id="ev-viz" src="https://public.tableau.com/app/profile/soumya.tiwari2929/viz/EVMarketPerformanceInsights_17980346110390/EVMarketAnalysis-soumya" width="1800" height="1350" toolbar="bottom" hide-tabs></tableau-viz>
+      <tableau-viz id="ev-viz" src="{{ embed_url }}" width="1800" height="{{ view.height }}" toolbar="bottom" hide-tabs></tableau-viz>
     </div>
     <noscript>Enable JavaScript to interact with the embedded view, or use the Tableau Public link above.</noscript>
     <footer>Soumya Tiwari · Baderia Global Institute Of Engineering & Management (RGPV) , Jabalpur · Visualisations hosted on Tableau Public. Internet access is required. On smaller screens, scroll the visualisation horizontally.</footer>
